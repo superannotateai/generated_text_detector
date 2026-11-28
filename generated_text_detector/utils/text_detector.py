@@ -84,7 +84,7 @@ class GeneratedTextDetector:
         :return: List of scores
         :rtype: list[float]
         """
-        tokens = self.tokenizer.batch_encode_plus(
+        tokens = self.tokenizer(
             texts,
             add_special_tokens=True,
             max_length=self.__max_len,
